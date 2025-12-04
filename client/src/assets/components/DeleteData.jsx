@@ -45,11 +45,11 @@ const DeleteData = () => {
         <select
           value={selectedId}
           onChange={(e) => setSelectedId(e.target.value)}
-          className="w-full border border-gray-300 p-2 rounded-lg"
+          className="w-full border border-gray-300 text-red-500 font-bold p-2 rounded-lg"
         >
           <option value="">-- Select Product --</option>
           {products.map((p) => (
-            <option key={p.id} value={p.id}>
+            <option className='font-semibold' key={p.id} value={p.id}>
               {p.name}
             </option>
           ))}

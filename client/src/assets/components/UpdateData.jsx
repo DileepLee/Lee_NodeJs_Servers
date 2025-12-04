@@ -55,17 +55,17 @@ const UpdateData = () => {
 
   return (
     <div className="bg-white p-8 rounded-xl shadow-lg w-full max-w-lg">
-      <h2 className="text-3xl font-bold text-center mb-6 text-rose-600">Update Product</h2>
+      <h2 className="text-3xl font-bold text-center mb-6 text-yellow-600">Update Product</h2>
       <div className="mb-4">
         <label className="block font-semibold mb-1 text-gray-700">Select Product</label>
         <select
           value={selectedId}
           onChange={handleSelect}
-          className="w-full border border-gray-300 p-2 rounded-lg"
+          className="w-full border border-gray-300 p-2 font-bold text-[#e18d0e] rounded-lg"
         >
           <option value="">-- Select Product --</option>
           {products.map((p) => (
-            <option key={p.id} value={p.id}>
+            <option className='font-semibold' key={p.id} value={p.id}>
               {p.name}
             </option>
           ))}

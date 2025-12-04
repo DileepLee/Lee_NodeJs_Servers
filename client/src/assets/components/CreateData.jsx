@@ -35,7 +35,7 @@ const CreateData = () => {
 
   return (
     <div className="bg-white p-8 rounded-xl shadow-lg w-full max-w-lg">
-      <h2 className="text-3xl font-bold text-center mb-6 text-rose-600">Create Product</h2>
+      <h2 className="text-3xl font-bold text-center mb-6 text-blue-500">Create Product</h2>
       <form onSubmit={handleSubmit} className="flex flex-col gap-4">
         <div>
           <label className="block text-gray-700 font-semibold mb-1">Product Name</label>
@@ -72,7 +72,7 @@ const CreateData = () => {
             className="w-full border border-gray-300 p-2 rounded-lg focus:outline-none focus:ring-2 focus:ring-rose-500"
           />
         </div>
-        <button type="submit" className="bg-rose-600 text-white font-semibold py-2 rounded-lg hover:bg-rose-700 transition">
+        <button type="submit" className="bg-blue-500 text-white font-semibold py-2 rounded-lg hover:bg-rose-700 transition">
           Add Product
         </button>
       </form>
